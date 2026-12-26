@@ -34,6 +34,10 @@ Recover lost codes from the untouched source. Padding every SKU to five digits w
 
 **Limits.** Fix input problems first and recheck. A blank result in F is not an all-clear. Matches use exact, case-sensitive text within `D8:D207`; codes in separate batches, case-insensitive matches in the target system and differences hidden by earlier conversions can escape detection. Rows omitted from both files are invisible. The sheet does not reconstruct missing values, join reordered data, or validate the source. It runs locally without macros or external data connections.
 
+## What if one SKU has several lots?
+
+A repeated SKU can be correct in a warehouse report. For example, two rows for product `00010` may describe lots `00001` and `00002`. Keep both rows and compare quantities by product and lot. Our [worked example in Excel for Odoo exports](https://github.com/asmisha/odoo-lot-examples#1-inventory-at-date-by-lot) shows how a total of 10 can hide two errors.
+
 ## Report a problem
 
 [Open an issue](https://github.com/asmisha/csv-import-checks/issues) with a made-up example, your Calc version and the result you expected. Issues are public. Keep customer data, real exports and screenshots of your own records private.
